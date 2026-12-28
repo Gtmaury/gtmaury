@@ -1,35 +1,44 @@
-### ¡Hola, soy Mauricio 👋
+### Hi, I'm Mauricio 👋
 
-<p align="center">
-  <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg" width="350"/>
-</p>
+Full-stack developer and freelance web builder. I build modern, fast web apps and business sites, and I use AI tools to ship faster. Open to remote work.
 
-Actualmente estoy en una misión para convertirme en un desarrollador web, armado con un teclado y una cantidad industrial de café ☕. Mi viaje de autoaprendizaje me ha llevado por los increíbles mundos de:
-
-* **Platzi:** Donde nunca paro de aprender.
-* **freeCodeCamp:** Construyendo mi camino, un proyecto a la vez.
+Portfolio: [porfolio-lime-ten.vercel.app](https://porfolio-lime-ten.vercel.app/)
 
 ---
 
-### 🚀 Mi Stack Actual
+### Stack
 
-Estoy enfocado en dominar las bases del desarrollo web. ¡Todo gran edificio necesita cimientos sólidos!
-
-* **HTML:** Creando el esqueleto de la web. ¡Las etiquetas son mis legos!
-* **CSS:** Dándole estilo y magia visual a todo. A veces me pelea, pero siempre ganamos la batalla.
-* **JavaScript:** Empezando a dar vida y funcionalidad a mis proyectos. ¡Aquí es donde la verdadera aventura comienza!
-
----
-
-### 🌐 Idiomas
-
-* **Español:** Nativo.
-* **Inglés:** Nivel intermedio. ¡Me siento cómodo leyendo documentación técnica y puedo mantener una conversación!
+- **Languages:** TypeScript, JavaScript, HTML, CSS
+- **Frontend:** React, Next.js, Tailwind CSS, Vite
+- **Backend & data:** Node.js, Express, PostgreSQL, Supabase
+- **Also worked with:** Svelte, SolidJS, Angular, Ionic
+- **Tools:** Git, GitHub, Vercel, Docker
+- **AI-assisted development:** Cursor, Claude Code
 
 ---
 
-### 📫 ¿Conectamos?
+### Selected work
 
-¡Siempre estoy abierto a colaborar en proyectos interesantes y a aprender de otros desarrolladores! Puedes encontrarme por aquí o en [LinkedIn](https://www.linkedin.com/in/mauricio-gonzalez-1a5b8933b/).
+- **[Vitrina](https://vitrina-ecru-seven.vercel.app/)** — counter tool for a local shop: price an offer, keep the margin private, and write the customer message for WhatsApp, Instagram, Threads, or LinkedIn, with the bolívar total.
+- **[Colormar](https://colormar.vercel.app/)** — paint-store site with an interactive React color picker, calculator, and quoting flow.
+- **[Focus Lofi Room](https://porfolio-lime-ten.vercel.app/focus-lofi-room/)** — 16-bit pixel-art lofi focus room for Android and web, with a Pomodoro timer, ambient mixer, and local tasks.
+- **[NextGame](https://nextgame-silk.vercel.app/)** — arcade catalog PWA with a desktop mosaic and a mobile swipe feed.
+- Business sites on the [portfolio](https://porfolio-lime-ten.vercel.app/): HCS Trading, Torino Caffè, OdontosG, and TV Zamora.
 
-¡Gracias por visitar mi perfil! 
+---
+
+### Languages
+
+- **Spanish:** Native
+- **English:** B2
+
+---
+
+### Connect
+
+Open to remote work, freelance projects, and a conversation about web development.
+
+- Portfolio: [porfolio-lime-ten.vercel.app](https://porfolio-lime-ten.vercel.app/)
+- X: [@Grmauan](https://x.com/Grmauan)
+- LinkedIn: [Mauricio González](https://www.linkedin.com/in/mauricio-gonzalez-1a5b8933b/)
+- Bluesky: [@gtmauan.bsky.social](https://bsky.app/profile/gtmauan.bsky.social)
